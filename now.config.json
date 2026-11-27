@@ -1,0 +1,15 @@
+{
+  "scope": "x_vmk_vm_hw_f1",
+  "scopeId": "1a281827f355d0a2a3f16cb4329f5b55",
+  "name": "Vm Hw F1",
+  "metadataDir": "src/plugin-xmls",
+  "appOutputDir": "dist-metadata/app",
+  "packageSourceCodeOnInstance": true,
+  "staticContent": {
+    "assets": {
+      "./public/**": {
+        "publicPath": "[$config.aiux.basename]/public"
+      }
+    }
+  }
+}

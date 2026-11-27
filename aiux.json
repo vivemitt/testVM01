@@ -1,0 +1,14 @@
+{
+  "name": "Vm Hw F1",
+  "projectId": "x_vmk_vm_hw_f1_vm_hw_f1",
+  "basename": "vm-hw-f1",
+  "srcDir": "src/lux",
+  "landing": "/home",
+  "createAnalyticsApp": true,
+  "development": {
+    "token": ""
+  },
+  "build": {
+    "exclude": ["**/*.test.js", "**/test/**"]
+  }
+}
